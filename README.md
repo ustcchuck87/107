@@ -62,6 +62,7 @@
 ```
 107/
 ├── README.md                    # 本文档
+├── LICENSE                      # MIT 开源协议
 ├── requirements.txt             # Python 依赖
 ├── run.sh                       # Linux / macOS 一键启动（桌面 GUI）
 ├── run.bat                      # Windows 一键启动（桌面 GUI）
@@ -423,3 +424,10 @@ Python 自带的 tkinter 实现，**无需任何额外依赖**。运行 `run.bat
 **Q：如何把服务部署到 Linux 服务器？**
 与本地一致：克隆代码 → `bash run.sh`。如需长期运行建议配合 `systemd` 或 `nohup`，例如：
 `nohup .venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000 > app.log 2>&1 &`
+
+---
+
+## 12. 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。使用或分发本项目时，请保留版权声明与许可声明原文。
+
